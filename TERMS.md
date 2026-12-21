@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Terms of Service"
+---
+
 MY SON HUB — Terms of Service
 
 Last Updated: December 21, 2026
