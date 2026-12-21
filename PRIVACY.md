@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Privacy Policy"
+---
+
 MY SON HUB — Privacy Policy
 
 Last Updated: December 21, 2026
