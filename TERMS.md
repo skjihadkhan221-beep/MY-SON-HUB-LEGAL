@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Terms of Service"
+permalink: /TERMS.html/index.html
 ---
 
 MY SON HUB — Terms of Service
