@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Data Deletion Instructions"
+---
+
 MY SON HUB — Data Deletion Instructions
 
 Last Updated: December 21, 2026
